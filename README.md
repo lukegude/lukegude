@@ -1,10 +1,11 @@
-<h1> <a href="https://lukegude.github.io" target = "_blank">Luke Gude</a></h1>
-<h2>:computer: Computer Science @ <a href = "https://umbc.edu" target = "_blanl">UMBC</a></h2>
+# Luke Gude
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=lukegude&label=Profile%20views&color=0e75b6&style=flat" alt="lukegude" /> </p>
-<p>My name is Luke Gude. I am a senior computer science student at UMBC</p> 
-My areas of study focus primarily on Data Science, Machine Learning, Automation, and Advanced Data Structures.</p> 
+I’m a software engineer focused on getting computer vision models into production. I build the pipelines and tools around them, from dataset curation and annotation to model training, deployment, and monitoring.
 
+I work mostly in Python and PyTorch for ML, TypeScript for developer tools, and C++ for side projects. I earned my B.S. in Computer Science at UMBC.
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=lukegude&show_icons=true&locale=en&layout=compact" alt="lukegude" /></p>
+## Side project
 
+[Moostream](https://github.com/lukegude/moostream) is a terminal-based YouTube audio player I built with C++, imtui, and libmpv.
+
+[Personal website](https://lukegude.github.io)
